@@ -3,7 +3,7 @@
   "changelog": [
     "@changesets/changelog-github",
     {
-      "repo": "sonofmagic/vue2-sticky"
+      "repo": "icelib/vue2-sticky"
     }
   ],
   "commit": false,

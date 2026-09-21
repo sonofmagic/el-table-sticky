@@ -20,7 +20,7 @@ For more details, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Contributors
 
-Thanks to [all contributors](https://github.com/sonofmagic/vue2-sticky/graphs/contributors)!
+Thanks to [all contributors](https://github.com/icelib/vue2-sticky/graphs/contributors)!
 
 ## Authors
 

@@ -5,11 +5,11 @@
   "author": "ice breaker <1324318532@qq.com>",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/sonofmagic/vue2-sticky.git",
+    "url": "git+https://github.com/icelib/vue2-sticky.git",
     "directory": "packages/el-table-sticky-vue2"
   },
   "bugs": {
-    "url": "https://github.com/sonofmagic/vue2-sticky/issues"
+    "url": "https://github.com/icelib/vue2-sticky/issues"
   },
   "exports": {
     ".": "./src/directives/index.ts",
